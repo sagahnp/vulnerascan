@@ -2,17 +2,17 @@
 
 > A privacy-first, multi-ecosystem dependency vulnerability scanner powered by the Open Source Vulnerability (OSV) database.
 
-VulneraScan helps developers identify known dependency vulnerabilities early in the software development lifecycle. Every scan runs locally, producing standardized outputs for developers, CI/CD pipelines, and security tooling without requiring project source code or dependency information to be uploaded to external services.
+VulneraScan helps developers identify known dependency vulnerabilities early in the software development lifecycle. Scans run on your machine and produce standardized outputs for developers, CI/CD pipelines, and security tooling. Your source code never leaves your machine; only package names and versions are sent to the public OSV API to look up known vulnerabilities.
 
 ## Why VulneraScan?
 
 Modern software projects depend on hundreds or even thousands of third-party packages. Tracking vulnerabilities across those dependencies can quickly become difficult, especially when working with multiple programming languages and build systems.
 
-VulneraScan was created to provide a simple, transparent, and extensible way to identify known vulnerabilities while remaining completely local-first.
+VulneraScan was created to provide a simple, transparent, and extensible way to identify known vulnerabilities while keeping source code on your machine.
 
 ### Key Principles
 
-- **Privacy First** — Project source code and dependency graphs remain on your machine.
+- **Privacy First** — Source code and the full dependency graph stay on your machine; only package names and versions are queried against OSV.
 - **Multi-Ecosystem** — Scan projects across multiple programming language ecosystems through a unified workflow.
 - **Consistent Results** — Every supported ecosystem produces the same normalized dependency and vulnerability models.
 - **Developer Friendly** — Command-line interface, browser dashboard, machine-readable reports, and security export formats.
