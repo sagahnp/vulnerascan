@@ -23,8 +23,8 @@ FROM node:20-alpine
 # Define build arguments for OCI metadata
 ARG TITLE="vulnerascan"
 ARG DESCRIPTION="Developer-first vulnerability scanner for modern software projects."
-ARG SOURCE="https://github.com/hnpsaga/vulnerascan"
-ARG DOCUMENTATION="https://github.com/hnpsaga/vulnerascan#readme"
+ARG SOURCE="https://github.com/sagahnp/vulnerascan"
+ARG DOCUMENTATION="https://github.com/sagahnp/vulnerascan#readme"
 ARG LICENSES="MIT"
 ARG VERSION="0.0.3"
 ARG REVISION="unknown"

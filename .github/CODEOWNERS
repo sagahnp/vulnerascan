@@ -2,17 +2,17 @@
 # This file defines code ownership for the VulneraScan repository.
 # See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 
-# Global ownership — all files require review from @hnpsaga
-* @hnpsaga
+# Global ownership — all files require review from @sagahnp
+* @sagahnp
 
 # Source code
-/src/ @hnpsaga
+/src/ @sagahnp
 
 # Tests
-/tests/ @hnpsaga
+/tests/ @sagahnp
 
 # GitHub workflows require explicit review
-/.github/workflows/ @hnpsaga
+/.github/workflows/ @sagahnp
 
 # Documentation
-/docs/ @hnpsaga
+/docs/ @sagahnp

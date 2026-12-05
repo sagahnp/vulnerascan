@@ -43,15 +43,15 @@
   ],
   "author": {
     "name": "Hari Naga Praveen Saga",
-    "url": "https://github.com/hnpsaga"
+    "url": "https://github.com/sagahnp"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hnpsaga/vulnerascan.git"
+    "url": "git+https://github.com/sagahnp/vulnerascan.git"
   },
-  "homepage": "https://github.com/hnpsaga/vulnerascan#readme",
+  "homepage": "https://github.com/sagahnp/vulnerascan#readme",
   "bugs": {
-    "url": "https://github.com/hnpsaga/vulnerascan/issues"
+    "url": "https://github.com/sagahnp/vulnerascan/issues"
   },
   "publishConfig": {
     "access": "public"

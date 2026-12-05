@@ -76,7 +76,7 @@ npx @hnpsaga/vulnerascan scan
 Pull the latest image:
 
 ```bash
-docker pull ghcr.io/hnpsaga/vulnerascan:latest
+docker pull ghcr.io/sagahnp/vulnerascan:latest
 ```
 
 Run a scan against the current project:
@@ -85,7 +85,7 @@ Run a scan against the current project:
 docker run --rm \
   -v $(pwd):/project \
   -v ~/.vulnerascan:/root/.vulnerascan \
-  ghcr.io/hnpsaga/vulnerascan:latest \
+  ghcr.io/sagahnp/vulnerascan:latest \
   scan
 ```
 
@@ -101,7 +101,7 @@ Start the dashboard server:
 docker run --rm \
   -p 4000:4000 \
   -v ~/.vulnerascan:/root/.vulnerascan \
-  ghcr.io/hnpsaga/vulnerascan:latest \
+  ghcr.io/sagahnp/vulnerascan:latest \
   dashboard
 ```
 
@@ -130,7 +130,7 @@ npm install -g @hnpsaga/vulnerascan@latest
 Pull the latest image:
 
 ```bash
-docker pull ghcr.io/hnpsaga/vulnerascan:latest
+docker pull ghcr.io/sagahnp/vulnerascan:latest
 ```
 
 ---
@@ -156,7 +156,7 @@ rm -rf ~/.vulnerascan
 Remove the image:
 
 ```bash
-docker rmi ghcr.io/hnpsaga/vulnerascan:latest
+docker rmi ghcr.io/sagahnp/vulnerascan:latest
 ```
 
 If you used a persistent Docker volume or host directory for the workspace, remove it separately if it is no longer needed.

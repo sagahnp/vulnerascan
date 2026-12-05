@@ -216,7 +216,7 @@ Expose the dashboard port when starting the container:
 docker run --rm \
   -p 4000:4000 \
   -v ~/.vulnerascan:/root/.vulnerascan \
-  ghcr.io/hnpsaga/vulnerascan:latest \
+  ghcr.io/sagahnp/vulnerascan:latest \
   dashboard
 ```
 
